@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--==================== UNICONS ====================-->
+    <link rel="stylesheet" href="./assets/css/line.css">
+
+    <!--==================== SWIPER CSS ====================-->
+    <link rel="stylesheet" href="./assets/css/swiper-bundle.min.css">
+
+    <!--==================== CSS ====================-->
+    <link rel="stylesheet" href="./assets/css/styles.css">
+
+    <title>Responsive Portfolio Website</title>
+</head>
+<body>
+<!--==================== HEADER ====================-->
+<header class="header" id="header">
+    <nav class="nav container">
+        <a href="#" class="nav__logo">Amadou Ly</a>
+
+        <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list grid">
+                <li class="nav__item">
+                    <a href="#home" class="nav__link active-link">
+                        <i class="uil uil-estate nav__icon"></i> Accueil
+                    </a>
+                </li>
+                <li class="nav__item">
+                    <a href="#about" class="nav__link">
+                        <i class="uil nav__icon uil-user"></i> &Agrave; propos
+                    </a>
+                </li>
+                <li class="nav__item">
+                    <a href="#skills" class="nav__link">
+                        <i class="uil nav__icon uil-file-alt"></i> Comp&eacute;tences
+                    </a>
+                </li>
+                <li class="nav__item">
+                    <a href="#services" class="nav__link">
+                        <i class="uil nav__icon uil-briefcase-alt"></i> Services
+                    </a>
+                </li>
+                <li class="nav__item">
+                    <a href="#portfolio" class="nav__link">
+                        <i class="uil nav__icon uil-scenery"></i> Portfolio
+                    </a>
+                </li>
+                <li class="nav__item">
+                    <a href="#contact" class="nav__link">
+                        <i class="uil nav__icon uil-message"></i> Contactez-moi
+                    </a>
+                </li>
+            </ul>
+            <i class="uil uil-times nav__close" id="nav-close"></i>
+        </div>
+
+        <div class="nav__btns">
+            <!-- Bouton changement de thème -->
+            <i class="uil uil-moon change-theme" id="theme-button"></i>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="uil uil-apps"></i>
+            </div>
+        </div>
+    </nav>
+</header>
+<!--==================== MAIN ====================-->
+<main class="main">
+    <!--==================== HOME ====================-->
+   <section class="home section" id="home">
+        <div class="home__container container grid">
+            <div class="home__content grid">
+                <div class="home__social">
+                    <a href="https://www.linkedin.com" target="_blank" class="home__social-icon">
+                        <i class="uil uil-linkedin-alt"></i>
+                    </a>
+                    <a href="https://www.dribbble.com" target="_blank" class="home__social-icon">
+                        <i class="uil uil-dribbble"></i>
+                    </a>
+                    <a href="https://www.github.com" target="_blank" class="home__social-icon">
+                        <i class="uil uil-github-alt"></i>
+                    </a>
+                </div>
+
+                <div class="home__img">
+                    <svg class="home__blob" viewBox="0 0 200 187" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                        <mask id="mask0" mask-type="alpha">
+                            <path d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 165.547
+                            130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 129.362C2.45775
+                            97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 -0.149132 97.9666
+                            0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z"/>
+                        </mask>
+                        <g mask="url(#mask0)">
+                            <path d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346
+                            165.547 130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403
+                            129.362C2.45775 97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028
+                            -0.149132 97.9666 0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z"/>
+
+                            <image class="home__blob-img" x="12" y="18" xlink:href="assets/img/perfil.png"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <div class="home__data">
+                    <h1 class="home__title">Salut, je suis Amadou Ly</h1>
+                    <h3 class="home__subtitle">R&eacute;gisseur Lumi&egrave;re & Cr&eacute;atif Multim&eacute;dia</h3>
+                    <p class="home__description">
+                        Sp&eacute;cialiste en r&eacute;gie lumi&egrave;re avec une expertise en production vid&eacute;o et photographie.
+                        Je cr&eacute;e des ambiances lumineuses uniques et captivantes pour vos &eacute;v&eacute;nements.
+                    </p>
+                    <a href="#contact" class="button button--flex">
+                        Contactez-moi <i class="uil uil-message button__icon"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="home__scroll">
+                <a href="#about" class="home__scroll-button button--flex">
+                    <i class="uil uil-mouse-alt home__scroll-mouse"></i>
+                    <span class="home__scroll-name">D&eacute;filer vers le bas</span>
+                    <i class="uil uil-arrow-down home__scroll-arrow"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!--==================== ABOUT ====================-->
+    <section class="about section" id="about">
+        <h2 class="section__title">&Agrave; propos de moi</h2>
+        <span class="section__subtitle">Mon parcours</span>
+
+        <div class="about__container container grid">
+            <img src="assets/img/about.jpg" alt="Amadou Ly - R&eacute;gisseur Lumi&egrave;re" class="about__img">
+
+            <div class="about__data">
+                <p class="about__description">
+                    Expert en r&eacute;gie lumi&egrave;re, &eacute;lectricit&eacute; et audiovisuel avec une passion pour la cr&eacute;ation d'ambiances lumineuses exceptionnelles.
+                </p>
+                <div class="about__info">
+                    <div>
+                        <span class="about__info-title">08+</span>
+                        <span class="about__info-name">Ann&eacute;es <br> d'exp&eacute;rience</span>
+                    </div>
+                    <div>
+                        <span class="about__info-title">20+</span>
+                        <span class="about__info-name">Projets <br> r&eacute;alis&eacute;s</span>
+                    </div>
+                    <div>
+                        <span class="about__info-title">05+</span>
+                        <span class="about__info-name">Entreprises <br> collabor&eacute;es</span>
+                    </div>
+                </div>
+
+                <div class="about__buttons">
+                    <a download="" href="assets/pdf/Alexa-Cv.pdf" class="button button--flex">
+                        T&eacute;l&eacute;charger CV <i class="uil uil-download-alt button__icon"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--==================== SKILLS ====================-->
+    <section class="skills section" id="skills">
+        <h2 class="section__title">Comp&eacute;tences</h2>
+        <span class="section__subtitle">Mon niveau technique</span>
+
+        <div class="skills__container container grid">
+            <div>
+                <!--==================== SKILLS 1 ====================-->
+              <div class="skills__content skills__open">
+    <div class="skills__header">
+        <i class="uil uil-lightbulb skills__icon"></i>
+
+        <div>
+            <h1 class="skills__title">R&eacute;gisseur Lumi&egrave;re</h1>
+            <span class="skills__subtitle">Plus de 4 ans d'exp&eacute;rience</span>
+        </div>
+
+        <i class="uil uil-angle-down skills__arrow"></i>
+    </div>
+
+    <div class="skills__list grid">
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">Conception Lumi&egrave;re</h3>
+                <span class="skills__number">95%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__html"></span>
+            </div>
+        </div>
+
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">Programmation Console</h3>
+                <span class="skills__number">90%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__css"></span>
+            </div>
+        </div>
+
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">&eacute;lectricit&eacute; Spectacle</h3>
+                <span class="skills__number">85%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__js"></span>
+            </div>
+        </div>
+
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">Direction Technique</h3>
+                <span class="skills__number">80%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__react"></span>
+            </div>
+        </div>
+
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">Coordination &eacute;quipe</h3>
+                <span class="skills__number">75%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__ui"></span>
+            </div>
+        </div>
+    </div>
+</div>
+                <!--==================== SKILLS 2 ====================-->
+                <div class="skills__content skills__close">
+    <div class="skills__header">
+        <i class="uil uil-video skills__icon"></i>
+
+        <div>
+            <h1 class="skills__title">Audiovisuel</h1>
+            <span class="skills__subtitle">Plus de 2 ans d'exp&eacute;rience</span>
+        </div>
+
+        <i class="uil uil-angle-down skills__arrow"></i>
+    </div>
+
+    <div class="skills__list grid">
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">Production Vid&eacute;o</h3>
+                <span class="skills__number">85%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__video"></span>
+            </div>
+        </div>
+
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">Photographie</h3>
+                <span class="skills__number">80%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__photo"></span>
+            </div>
+        </div>
+
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">Montage & Post-production</h3>
+                <span class="skills__number">75%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__editing"></span>
+            </div>
+        </div>
+
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">Son & Prise de son</h3>
+                <span class="skills__number">70%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__audio"></span>
+            </div>
+        </div>
+
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">&eacute;clairage Studio</h3>
+                <span class="skills__number">90%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__lighting"></span>
+            </div>
+        </div>
+    </div>
+</div>
+                <!--==================== SKILLS 3 ====================-->
+      <div class="skills__content skills__close">
+    <div class="skills__header">
+        <i class="uil uil-bolt skills__icon"></i>
+
+        <div>
+            <h1 class="skills__title">&eacute;lectricit&eacute; Spectacle</h1>
+            <span class="skills__subtitle">Plus de 5 ans d'exp&eacute;rience</span>
+        </div>
+
+        <i class="uil uil-angle-down skills__arrow"></i>
+    </div>
+
+    <div class="skills__list grid">
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">Installation &eacute;lectrique</h3>
+                <span class="skills__number">95%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__installation"></span>
+            </div>
+        </div>
+
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">S&eacute;curit&eacute; &eacute;lectrique</h3>
+                <span class="skills__number">90%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__securite"></span>
+            </div>
+        </div>
+
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">Cablage & Raccordement</h3>
+                <span class="skills__number">85%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__cablage"></span>
+            </div>
+        </div>
+
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">Normes Spectacle</h3>
+                <span class="skills__number">88%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__normes"></span>
+            </div>
+        </div>
+
+        <div class="skills__data">
+            <div class="skills__titles">
+                <h3 class="skills_name">Groupe &eacute;lectrog&egrave;ne</h3>
+                <span class="skills__number">80%</span>
+            </div>
+            <div class="skills__bar">
+                <span class="skills__percentage skills__groupe"></span>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+    <!--==================== QUALIFICATION ====================-->
+<section class="qualification section">
+        <h2 class="section__title">Parcours</h2>
+        <span class="section__subtitle">Mon parcours professionnel</span>
+
+        <div class="qualification__container container">
+            <div class="qualification__tabs">
+                <div class="qualification__button button--flex qualification__active" data-target="#education">
+                    <i class="uil uil-graduation-cap qualification__icon"></i>
+                    Formation
+                </div>
+                <div class="qualification__button button--flex" data-target="#work">
+                    <i class="uil uil-briefcase-alt qualification__icon"></i>
+                    Exp&eacute;rience
+                </div>
+            </div>
+            <div class="qualification__sections">
+                <!-- FORMATION -->
+                <div class="qualification__content qualification__active" data-content id="education">
+                    <!-- 1 -->
+                    <div class="qualification__data">
+                        <div>
+                            <h3 class="qualification__title">Baccalaur&eacute;at Technologique</h3>
+                            <span class="qualification__subtitle">Lyc&eacute;e Polytechnique Andr&eacute; Petavin - Saint-Louis</span>
+                            <div class="qualification__calendar">
+                                <i class="uil uil-calendar-alt"></i>
+                                2017 - 2020
+                            </div>
+                        </div>
+
+                        <div>
+                            <span class="qualification__rounder"></span>
+                            <span class="qualification__line"></span>
+                        </div>
+                    </div>
+
+                    <!-- 2 -->
+                    <div class="qualification__data">
+                        <div></div>
+
+                        <div>
+                            <span class="qualification__rounder"></span>
+                            <!-- <span class="qualification__line"></span> -->
+                        </div>
+
+                        <div>
+                            <h3 class="qualification__title">Formation Technique Audiovisuelle</h3>
+                            <span class="qualification__subtitle">Certifications en r&eacute;gie lumi&egrave;re</span>
+                            <div class="qualification__calendar">
+                                <i class="uil uil-calendar-alt"></i>
+                                2020 - 2021
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EXP&eacute;RIENCE -->
+                <div class="qualification__content" data-content id="work">
+                    <!-- 1 -->
+                    <div class="qualification__data">
+                        <div>
+                            <h3 class="qualification__title">R&eacute;gisseur Lumi&egrave;re</h3>
+                            <span class="qualification__subtitle">Biennale de Dakar - S&eacute;n&eacute;gal</span>
+                            <div class="qualification__calendar">
+                                <i class="uil uil-calendar-alt"></i>
+                                2020 - 2022
+                            </div>
+                        </div>
+
+                        <div>
+                            <span class="qualification__rounder"></span>
+                            <span class="qualification__line"></span>
+                        </div>
+                    </div>
+
+                    <!-- 2 -->
+                    <div class="qualification__data">
+                        <div></div>
+
+                        <div>
+                            <span class="qualification__rounder"></span>
+                            <span class="qualification__line"></span>
+                        </div>
+
+                        <div>
+                            <h3 class="qualification__title">Technicien Audiovisuel Senior</h3>
+                            <span class="qualification__subtitle">Biennale de Dakar - S&eacute;n&eacute;gal</span>
+                            <div class="qualification__calendar">
+                                <i class="uil uil-calendar-alt"></i>
+                                2022 - 2023
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3 -->
+                    <div class="qualification__data">
+                        <div>
+                            <h3 class="qualification__title">Chef &eacute;lectricien Spectacle</h3>
+                            <span class="qualification__subtitle">&eacute;v&eacute;nements culturels - S&eacute;n&eacute;gal</span>
+                            <div class="qualification__calendar">
+                                <i class="uil uil-calendar-alt"></i>
+                                2023 - Pr&eacute;sent
+                            </div>
+                        </div>
+
+                        <div>
+                            <span class="qualification__rounder"></span>
+                            <!-- <span class="qualification__line"></span> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--==================== SERVICES ====================-->
+    <section class="services section" id="services">
+        <h2 class="section__title">Services</h2>
+        <span class="section__subtitle">Ce que je propose</span>
+
+        <div class="services__container container grid">
+            <!--==================== SERVICES 1 ====================-->
+            <div class="services__content">
+                <div>
+                    <i class="uil uil-lightbulb services__icon"></i>
+                    <h3 class="services__title">R&eacute;gie <br> Lumi&egrave;re</h3>
+                </div>
+                <span class="button button--flex button--small button--link services__button">
+                    Voir plus
+                    <i class="uil uil-arrow-right button__icon"></i>
+                </span>
+
+                <div class="services__modal">
+                    <div class="services__modal-content">
+                        <h4 class="services__modal-title">R&eacute;gie <br> Lumi&egrave;re</h4>
+                        <i class="uil uil-times services__modal-close"></i>
+
+                        <ul class="services__modal-services grid">
+                            <li class="services__modal-service">
+                                <i class="uil uil-check-circle services__modal-icon"></i>
+                                <p>Conception et design d'&eacute;clairage pour &eacute;v&eacute;nements.</p>
+                            </li>
+                            <li class="services__modal-service">
+                                <i class="uil uil-check-circle services__modal-icon"></i>
+                                <p>Programmation sur consoles lumi&egrave;re professionnelles.</p>
+                            </li>
+                            <li class="services__modal-service">
+                                <i class="uil uil-check-circle services__modal-icon"></i>
+                                <p>Cr&eacute;ation d'ambiances lumineuses adapt&eacute;es.</p>
+                            </li>
+                            <li class="services__modal-service">
+                                <i class="uil uil-check-circle services__modal-icon"></i>
+                                <p>Direction technique lumi&egrave;re pour spectacles.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!--==================== SERVICES 2 ====================-->
+            <div class="services__content">
+                <div>
+                    <i class="uil uil-video services__icon"></i>
+                    <h3 class="services__title">Production <br> Audiovisuelle</h3>
+                </div>
+                <span class="button button--flex button--small button--link services__button">
+                    Voir plus
+                    <i class="uil uil-arrow-right button__icon"></i>
+                </span>
+
+                <div class="services__modal">
+                    <div class="services__modal-content">
+                        <h4 class="services__modal-title">Production <br> Audiovisuelle</h4>
+                        <i class="uil uil-times services__modal-close"></i>
+
+                        <ul class="services__modal-services grid">
+                            <li class="services__modal-service">
+                                <i class="uil uil-check-circle services__modal-icon"></i>
+                                <p>Tournage et production vid&eacute;o professionnelle.</p>
+                            </li>
+                            <li class="services__modal-service">
+                                <i class="uil uil-check-circle services__modal-icon"></i>
+                                <p>Photographie d'&eacute;v&eacute;nements et reportages.</p>
+                            </li>
+                            <li class="services__modal-service">
+                                <i class="uil uil-check-circle services__modal-icon"></i>
+                                <p>Montage et post-production vid&eacute;o.</p>
+                            </li>
+                            <li class="services__modal-service">
+                                <i class="uil uil-check-circle services__modal-icon"></i>
+                                <p>Captation sonore et mixage audio.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!--==================== SERVICES 3 ====================-->
+            <div class="services__content">
+                <div>
+                    <i class="uil uil-bolt services__icon"></i>
+                    <h3 class="services__title">&eacute;lectricit&eacute; <br> Spectacle</h3>
+                </div>
+                <span class="button button--flex button--small button--link services__button">
+                    Voir plus
+                    <i class="uil uil-arrow-right button__icon"></i>
+                </span>
+
+                <div class="services__modal">
+                    <div class="services__modal-content">
+                        <h4 class="services__modal-title">&eacute;lectricit&eacute; <br> Spectacle</h4>
+                        <i class="uil uil-times services__modal-close"></i>
+
+                        <ul class="services__modal-services grid">
+                            <li class="services__modal-service">
+                                <i class="uil uil-check-circle services__modal-icon"></i>
+                                <p>Installation &eacute;lectrique pour &eacute;v&eacute;nements.</p>
+                            </li>
+                            <li class="services__modal-service">
+                                <i class="uil uil-check-circle services__modal-icon"></i>
+                                <p>Conformit&eacute; aux normes de s&eacute;curit&eacute; &eacute;lectrique.</p>
+                            </li>
+                            <li class="services__modal-service">
+                                <i class="uil uil-check-circle services__modal-icon"></i>
+                                <p>Cablage et raccordement professionnel.</p>
+                            </li>
+                            <li class="services__modal-service">
+                                <i class="uil uil-check-circle services__modal-icon"></i>
+                                <p>Gestion des groupes &eacute;lectrog&egrave;nes.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--==================== PORTFOLIO ====================-->
+    <section class="portfolio section" id="portfolio">
+        <h2 class="section__title">Portfolio</h2>
+        <span class="section__subtitle">Travaux r&eacute;cents</span>
+
+        <div class="portfolio__container container swiper-container">
+            <div class="swiper-wrapper">
+                <!--==================== PORTFOLIO 1 ====================-->
+                <div class="portfolio__content grid swiper-slide">
+                    <img src="assets/img/portfolio1.jpg" alt="Spectacle de lumi&eacute;re &egrave;v&egrave;nementiel" class="portfolio__img">
+
+                    <div class="portfolio__data">
+                        <h3 class="portfolio__title">&Egrave;v&eacute;nement Culturel</h3>
+                        <p class="portfolio__description">
+                            Conception et r&eacute;gie lumi&egrave;re pour un spectacle vivant avec ambiances dynamiques et effets sp&eacute;ciaux lumineux.
+                        </p>
+                        <a href="#" class="button button--flex button--small portfolio__button">
+                            Voir
+                            <i class="uil uil-arrow-right button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+                <!--==================== PORTFOLIO 2 ====================-->
+                <div class="portfolio__content grid swiper-slide">
+                    <img src="assets/img/portfolio2.jpg" alt="Installation audiovisuelle professionnelle" class="portfolio__img">
+
+                    <div class="portfolio__data">
+                        <h3 class="portfolio__title">Production Audiovisuelle</h3>
+                        <p class="portfolio__description">
+                            Captation vid&eacute;o et &eacute;clairage studio pour une production corporate avec montage et post-production.
+                        </p>
+                        <a href="#" class="button button--flex button--small portfolio__button">
+                            Voir
+                            <i class="uil uil-arrow-right button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+                <!--==================== PORTFOLIO 3 ====================-->
+                <div class="portfolio__content grid swiper-slide">
+                    <img src="assets/img/portfolio3.jpg" alt="Installation &eacute;lectrique spectacle" class="portfolio__img">
+
+                    <div class="portfolio__data">
+                        <h3 class="portfolio__title">Installation Technique</h3>
+                        <p class="portfolio__description">
+                            Mise en place compl&egrave;te de l'infrastructure &eacute;lectrique et technique pour un festival en ext&eacute;rieur.
+                        </p>
+                        <a href="#" class="button button--flex button--small portfolio__button">
+                            Voir
+                            <i class="uil uil-arrow-right button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-button-next">
+                <i class="uil uil-angle-right-b swiper-portfolio-icon"></i>
+            </div>
+            <div class="swiper-button-prev">
+                <i class="uil uil-angle-left-b swiper-portfolio-icon"></i>
+            </div>
+
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+    <!--==================== PROJECT IN MIND ====================-->
+    <section class="project section">
+        <div class="project__bg">
+            <div class="project__container container grid">
+                <div class="project__data">
+                    <h2 class="project__title">Vous avez un nouveau projet</h2>
+                    <p class="project__description">
+                        Contactez-moi d&egrave;s maintenant et b&eacute;n&eacute;ficiez de 30% de r&eacute;duction sur votre nouveau projet.
+                    </p>
+                    <a href="#contact" class="button button--flex button--white">
+                        Contactez-moi
+                        <i class="uil uil-message button__icon .project__icon"></i>
+                    </a>
+                </div>
+                <img src="assets/img/project.png" alt="Nouveau projet r&eacute;gie lumi&egrave;re" class="project__img">
+            </div>
+        </div>
+    </section>
+
+    <!--==================== TESTIMONIAL ====================-->
+    <section class="testimonial section">
+        <div class="section__title">T&eacute;moignages</div>
+        <span class="section__subtitle">Ce que disent mes clients</span>
+
+        <div class="testimonial__container container swiper-container">
+            <div class="swiper-wrapper">
+                <!--==================== TESTIMONIAL 1 ====================-->
+                <div class="testimonial__content swiper-slide">
+                    <div class="testimonial__data">
+                        <div class="testimonial__header">
+                            <img src="assets/img/testimonial1.jpg" alt="Client Biennale de Dakar" class="testimonial__img">
+                            <div>
+                                <h3 class="testimonial__name">Directeur Biennale</h3>
+                                <span class="testimonial__client">Biennale de Dakar</span>
+                            </div>
+                        </div>
+                        <div>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                        </div>
+                    </div>
+
+                    <p class="testimonial__description">
+                        Un professionnel exceptionnel en r&eacute;gie lumi&egrave;re. Son travail sur l'&eacute;clairage de nos expositions a transform&eacute; l'exp&eacute;rience visuelle de nos visiteurs.
+                    </p>
+                </div>
+                <!--==================== TESTIMONIAL 2 ====================-->
+                <div class="testimonial__content swiper-slide">
+                    <div class="testimonial__data">
+                        <div class="testimonial__header">
+                            <img src="assets/img/testimonial2.jpg" alt="Client &eacute;v&eacute;nementiel" class="testimonial__img">
+                            <div>
+                                <h3 class="testimonial__name">Producteur &eacute;v&eacute;nementiel</h3>
+                                <span class="testimonial__client">&eacute;v&eacute;nements Culturels</span>
+                            </div>
+                        </div>
+                        <div>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                        </div>
+                    </div>
+
+                    <p class="testimonial__description">
+                        Expertise remarquable en audiovisuel et &eacute;lectricit&eacute; spectacle. Ses installations techniques sont toujours impeccables et s&eacute;curis&eacute;es.
+                    </p>
+                </div>
+                <!--==================== TESTIMONIAL 3 ====================-->
+                <div class="testimonial__content swiper-slide">
+                    <div class="testimonial__data">
+                        <div class="testimonial__header">
+                            <img src="assets/img/testimonial3.jpg" alt="Client production" class="testimonial__img">
+                            <div>
+                                <h3 class="testimonial__name">R&eacute;alisateur</h3>
+                                <span class="testimonial__client">Production Audiovisuelle</span>
+                            </div>
+                        </div>
+                        <div>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                            <i class="uil uil-star .testimonial__icon-star"></i>
+                        </div>
+                    </div>
+
+                    <p class="testimonial__description">
+                        Maitrise parfaite de la lumi&egrave;re et de l'audiovisuel. Un partenaire de confiance pour toutes nos productions vid&eacute;o professionnelles.
+                    </p>
+                </div>
+            </div>
+            <div class="swiper-pagination swiper-pagination-testimonial"></div>
+        </div>
+    </section>
+
+    <!--==================== CONTACT ME ====================-->
+    <section class="contact section" id="contact">
+        <div class="section__title">Contactez-moi</div>
+        <span class="section__subtitle">Restons en contact</span>
+
+        <div class="contact__container container grid">
+            <div>
+                <div class="contact__information">
+                    <i class="uil uil-phone contact__icon"></i>
+
+                    <div>
+                        <h3 class="contact__title">T&eacute;l&eacute;phone</h3>
+                        <span class="contact__subtitle">+221 77 123 45 67</span>
+                    </div>
+                </div>
+                <div class="contact__information">
+                    <i class="uil uil-envelope contact__icon"></i>
+
+                    <div>
+                        <h3 class="contact__title">Email</h3>
+                        <span class="contact__subtitle">amadou.ly@email.com</span>
+                    </div>
+                </div>
+                <div class="contact__information">
+                    <i class="uil uil-map-marker contact__icon"></i>
+
+                    <div>
+                        <h3 class="contact__title">Localisation</h3>
+                        <span class="contact__subtitle">S&eacute;n&eacute;gal - Dakar</span>
+                    </div>
+                </div>
+            </div>
+
+            <form action="" class=".contact__form grid">
+                <div class="contact__inputs grid">
+                    <div class="contact__content">
+                        <label for="" class="contact__label">Nom</label>
+                        <input type="text" class="contact__input">
+                    </div>
+                    <div class="contact__content">
+                        <label for="" class="contact__label">Email</label>
+                        <input type="email" class="contact__input">
+                    </div>
+                </div>
+                <div class="contact__content">
+                    <label for="" class="contact__label">Projet</label>
+                    <input type="text" class="contact__input">
+                </div>
+                <div class="contact__content">
+                    <label for="" class="contact__label">Message</label>
+                    <textarea name="" id="" cols="0" rows="7" class="contact__input"></textarea>
+                </div>
+
+                <div>
+                    <a href="#" class="button button--flex">
+                        Envoyer le message
+                        <i class="uil uil-message button__icon"></i>
+                    </a>
+                </div>
+            </form>
+        </div>
+    </section>
+</main>
+
+<!--==================== FOOTER ====================-->
+<footer class="footer">
+    <div class="footer__bg">
+        <div class="footer__container container grid">
+            <div>
+                <h1 class="footer__title">Amadou Ly</h1>
+                <span class="footer__subtitle">R&eacute;gisseur Lumi&egrave;re</span>
+            </div>
+
+            <ul class="footer__links">
+                <li>
+                    <a href="#services" class="footer__link">Services</a>
+                </li>
+                <li>
+                    <a href="#portfolio" class="footer__link">Portfolio</a>
+                </li>
+                <li>
+                    <a href="#contact" class="footer__link">Contactez-moi</a>
+                </li>
+            </ul>
+
+            <div class="footer__socials">
+                <a href="https://www.facebook.com/" target="_blank" class="footer__social">
+                    <i class="uil uil-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" class="footer__social">
+                    <i class="uil uil-instagram"></i>
+                </a>
+                <a href="https://www.linkedin.com/" target="_blank" class="footer__social">
+                    <i class="uil uil-linkedin-alt"></i>
+                </a>
+            </div>
+            <p class="footer__copy">&#169; Aura-doxa. Tous droits r&eacute;serv&eacute;s</p>
+        </div>
+    </div>
+</footer>
+<!--==================== SCROLL TOP ====================-->
+<a href="#" class="scrollup" id="scroll-up">
+    <i class="uil uil-arrow-up scrollup__icon"></i>
+</a>
+
+
+<!--==================== SWIPER JS ====================-->
+<script src="./assets/js/swiper-bundle.min.js"></script>
+
+<!--==================== MAIN JS ====================-->
+<script src="./assets/js/main.js"></script>
+</body>
+</html>
